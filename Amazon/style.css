@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+.navbar {
+    height: 60px;
+    background-color: #131a22;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: sticky;
+    top: 0;
+}
+
+.nav-logo {
+   height: 50px;
+   width: 100px;
+}
+
+.logo {
+    background-image: url("amazon_logo.png") ;
+    background-size: cover;
+    height: 50px;
+    width: 100%; 
+}
+
+.border {
+     border: 1.5px transparent solid ;
+     border-radius: 5px;
+}
+
+.border:hover{
+    border: 1.5px solid #ff9900;
+}
+
+.add-first {
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 15px;
+}
+
+.add-sec {
+     font-size: 1rem;
+     margin-left: 5px;
+}
+
+.nav-address{
+    padding: 10px;
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+
+.nav-search {
+    margin-left: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    height: 50px;
+    border-radius: 5px;
+    width: 630px;
+}
+
+.search-select {
+    background-color: #f3f3f3;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: none;
+    width: 100px;
+}
+
+.search-bar {
+    font-size: 1rem;
+    border: none;
+    width: 100%;
+    text-align: center;
+}
+
+.search-icon{
+    width: 45px;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ff9900;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    color: #0f1111;
+}
+
+.cart{
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 5px;
+}
+
+.cart-box {
+    position: fixed;
+    top: 60px;
+    right: 10px;
+    background: white;
+    width: 260px;
+    max-height: 300px;
+    overflow-y: auto;
+    border-radius: 6px;
+    box-shadow: 0 0 8px #0003;
+    display: none;
+    padding: 10px; 
+}
+
+.cart-section h3 {
+    margin: 0 0 10px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #ccc;
+    text-align: center;
+}
+
+.card img {
+    object-fit: contain;
+    height: 200px;
+    width: 100%;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    padding: 15px;
+    gap: 15px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+    padding: 7px;
+}
+
+.btn {
+    background: #ff9900;
+    border-radius: 4px;
+    border: none;
+    text-align: center;
+    width: 100%;
+    margin-top: 10px;
+    padding: 7px;
+}
+
+.footer {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+
+  padding: 12px 10px;
+  background-color: #131a22; 
+  color: #ddd;
+  font-size: 14px;
+
+  z-index: 1000;
+}
+
+.footer p {
+  margin: 0;
+  cursor: pointer;
+}
+
+.footer p:hover {
+  text-decoration: underline;
+  text-decoration-color: #ff9900;
+}
+
+.footer i {
+  font-size: 14px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <header> -->
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo">
+                  <a href="file:///C:/Users/LENOVO/Desktop/Amazon/index.html"></a>
+                </div>
+            </div>
+
+            <div class="nav-address border">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-sec">India</p>
+                </div>
+            </div>
+
+            <div class="nav-search border">
+                <select id="mySelect" size="5" class="search-select">
+                    <option>All</option>
+                    <option value="mobiles">MOBILES</option>
+                    <option value="laptop">LAPTOP</option>
+                    <option value="shoes">SHOES</option>
+                    <option value="clothes">CLOTHES</option>
+                </select>
+                <input id="searchInput" onkeyup="filterOptions()" placeholder="Search Amazon.in" type="text" class="search-bar">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="cart border" onclick="toggleCart()">
+                <p>
+                  <i class="fa-solid fa-cart-shopping"></i>
+                    <span>
+                        <sup id="cart-count">0</sup>
+                    </span>
+                </p>
+            </div>
+        </div>
+
+        <div id="cartBox" class="cart-box border">
+          <div class="cart-header">
+            <h2>Cart Items</h2>
+          </div>
+          <ul id="cart-items"></ul>
+          <h3>Total: ₹<span id="cart-total">0</span></h3>
+        </div>
+
+
+    <!-- </header> -->
+   
+    <!-- <main-products> -->
+       <div class="products">
+           <div class="card">
+              <div class="product">
+                <img src="redmi-15.webp">
+                <h4>REDMI-15</h4>
+                <P class="price">4599</P>
+                <button class="btn" onclick="addToCart('REDMI-15',4599)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="iphone-16.webp">
+                <h4>IPHONE-16</h4>
+                <P class="price">9999</P>
+                <button class="btn" onclick="addToCart('IPHONE-16',9999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="iphone-17.jpg">
+                <h4>IPHONE-17</h4>
+                <P class="price">11999</P>
+                <button class="btn" onclick="addToCart('IPHONE-17',11999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="samsung-24.webp">
+                <h4>SAMSUNG-24</h4>
+                <P class="price">9999</P>
+                <button class="btn" onclick="addToCart('SAMSUNG-24',9999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="samsung-25.webp">
+                <h4>SAMSUNG-25</h4>
+                <P class="price">11999</P>
+                <button class="btn" onclick="addToCart('SAMSUNG-25',11999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="macbook-air.jpg">
+                <h4>MACBOOK</h4>
+                <P class="price">21999</P>
+                <button class="btn" onclick="addToCart('MACBOOK',21999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="lenova.webp">
+                <h4>LENOVA</h4>
+                <P class="price">21999</P>
+                <button class="btn" onclick="addToCart('LENOVA',21999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="asus.webp">
+                <h4>ASUS</h4>
+                <P class="price">21999</P>
+                <button class="btn" onclick="addToCart('ASUS',21999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="hp.webp">
+                <h4>HP</h4>
+                <P class="price">19999</P>
+                <button class="btn" onclick="addToCart('SAMSUNG-25',19999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="dell.webp">
+                <h4>DELL</h4>
+                <P class="price">19999</P>
+                <button class="btn" onclick="addToCart('DELL',19999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="asian-shoes.jpg">
+                <h4>ASIAN</h4>
+                <P class="price">999</P>
+                <button class="btn" onclick="addToCart('DELL',999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="puma-shoes.webp">
+                <h4>PUMA</h4>
+                <P class="price">999</P>
+                <button class="btn" onclick="addToCart('DELL',999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="reebok-shoes.webp">
+                <h4>REEBOK</h4>
+                <P class="price">599</P>
+                <button class="btn" onclick="addToCart('DELL',599)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="asian-shoes.jpg">
+                <h4>ASIAN</h4>
+                <P class="price">699</P>
+                <button class="btn" onclick="addToCart('ASIAN',699)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="campus-shoes.webp">
+                <h4>CAMPUS</h4>
+                <P class="price">999</P>
+                <button class="btn" onclick="addToCart('CAMPUS',999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="men-jacket.webp">
+                <h4>MEN-JACKET</h4>
+                <P class="price">999</P>
+                <button class="btn" onclick="addToCart('MEN-JACKET',999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="men-pants.webp">
+                <h4>MEN-PANTS</h4>
+                <P class="price">999</P>
+                <button class="btn" onclick="addToCart('MEN-PANTS',999)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="tshirt.jpg">
+                <h4>TSHIRT</h4>
+                <P class="price">699</P>
+                <button class="btn" onclick="addToCart('TSHIRT',699)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="men-shirt.webp">
+                <h4>MEN-SHIRT</h4>
+                <P class="price">599</P>
+                <button class="btn" onclick="addToCart('MEN-SHIRT',599)">Add To Cart</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <div class="product">
+                <img src="men-tshirt.webp">
+                <h4>MEN-TSHIRT</h4>
+                <P class="price">699</P>
+                <button class="btn" onclick="addToCart('MEN-TSHIRT',699)">Add To Cart</button>
+              </div>
+           </div>
+      </div>
+    <!-- </main-products> -->
+    
+    <!-- <footer> -->
+      <div class="footer">
+        <i class="fa-solid fa-globe"></i>
+        <p>English</p>
+        <p>Condition of Use</p>
+        <p>Privacy Notice</p>
+        <i class="fa-regular fa-copyright"></i>
+        <p>1996-2026</p>
+        <a href="file:///C:/Users/LENOVO/Desktop/Amazon/index.html"><p>Amazon.com</p></a>
+      </div>
+    <!-- </footer> -->
+
+    <!-- <script> -->
+      <script src="script.js">
+      </script>
+    <!-- </script> -->
+</body>
+</html>
